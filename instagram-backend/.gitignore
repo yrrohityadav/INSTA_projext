@@ -1,0 +1,44 @@
+ # Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Instagram scraping secrets (CRITICAL!)
+cookies.json
+*.cookies.json
+cookies/
+secrets.json
+auth.json
+session.json
+credentials.json
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
